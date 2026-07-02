@@ -2,7 +2,7 @@
 
 **Cybersecurity Analyst | SOC Operations | Incident Response | Vulnerability Management**
 
-📧 [your.email@example.com] · 🔗 [LinkedIn](#) · 📍 [City, State]
+📧 [gladsonpierre@gmail.com] · 🔗 [linkedin.com/in/gladsonpierre] · 📍 [Irvington, NJ]
 
 ---
 
